@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@types/node": "^24",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "tsx": "^4.19.4"
   },
   "overrides": {
